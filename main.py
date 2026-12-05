@@ -3,7 +3,7 @@ import tkinter as tk
 
 # Main window
 root = tk.Tk()
-root.title("Nova Calculator")
+root.title("python Calculator")
 root.geometry("360x540")
 root.resizable(False, False)
 root.configure(bg="#151522")
@@ -115,3 +115,4 @@ footer = tk.Label(
 footer.pack(pady=12)
 
 root.mainloop()
+

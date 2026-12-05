@@ -1,5 +1,5 @@
 
-# 🧮 Nova Calculator
+# 🧮 python Calculator
 
 A modern desktop calculator built using Python and Tkinter.
 
